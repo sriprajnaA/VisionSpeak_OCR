@@ -1,8 +1,12 @@
 # Pi OCR Reader
 
-A real-time OCR (Optical Character Recognition) reader built on a Raspberry Pi 4B with a USB camera. Point the camera at any text, press Space, and it reads it out loud using Piper TTS.
+An assistive OCR-based reading system built using Raspberry Pi and a USB camera that captures printed text and reads it aloud in real time.
 
 ---
+
+## Why We Built This
+
+This project was created as a lightweight assistive reading tool for converting printed text into speech using affordable hardware. The goal was to build a fully offline system that could run on a Raspberry Pi without relying on cloud APIs or internet access.
 
 ## Demo
 
@@ -14,6 +18,7 @@ A real-time OCR (Optical Character Recognition) reader built on a Raspberry Pi 4
 
 - Raspberry Pi 4B
 - Quantron USB Camera
+- External Speaker/audio output  
 
 ---
 
@@ -23,6 +28,17 @@ A real-time OCR (Optical Character Recognition) reader built on a Raspberry Pi 4
 - Extracts text from images using Tesseract OCR
 - Reads text out loud using Piper TTS (natural neural voice)
 - Fully offline — no API keys or internet required
+
+---
+
+## Planned Improvements
+
+- Better preprocessing for low-light and blurry images
+- Multi-language OCR support
+- Voice command activation
+- Save extracted text to text files
+- Adjustable speech speed
+- Handwritten text recognition experiments
 
 ---
 
@@ -41,9 +57,10 @@ pi-ocr-reader/
 ## Installation
 
 **1. Clone the repo on your Raspberry Pi:**
+
 ```bash
-git clone https://github.com/YOUR_USERNAME/pi-ocr-reader.git
-cd pi-ocr-reader
+git clone https://github.com/sriprajnaA/VisionSpeak_OCR.git
+cd VisionSpeak_OCR
 ```
 
 **2. Run the setup script:**
@@ -126,13 +143,9 @@ echo "test" | /home/ptn/piper/piper --model /home/ptn/piper/voices/en_US-lessac-
 ```
 
 ---
-
-## Author
-
-**Sri** — Aerospace Engineering student at GITAM University, Hyderabad  
-Drone Engineering Trainee at Unlox
-
----
+## Contributors
+- **Sri Prajna** — Aerospace Engineering student 
+- **Ganti Tejaswini** — Electronics and Communication Engineering student
 
 ## License
 
